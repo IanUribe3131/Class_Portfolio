@@ -1,44 +1,86 @@
 html {
-    min-height: 100%;
-    position: relative;
+  min-height: 100%;
+  position: relative;
 }
 
 body {
-    background-color: beige !important;
+  background-color: beige !important;
 }
 
 h2 {
-    color: red;
+  color: red;
 }
 
 form input,
 select {
-    border-style: none;
+  border-style: none;
 }
 
-input[type=text]:focus {
-    border: 4px solid #c9b220;
+input[type="text"]:focus {
+  border: 4px solid #c9b220;
 }
 
 .header {
-    position: relative;
-    height: 100vh;
-    min-height: 500px;
-    background-image: url(../images/middle_earth.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    overflow: hidden;
-    border: none;
+  position: relative;
+  height: 100vh;
+  min-height: 500px;
+  background-image: url(../images/middle_earth.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+  border: none;
 }
 
 .header .overlay .title {
-    font-size: calc(30px + (70 - 30) * ((100vw - 320px) / (1200 - 320)));
-    font-weight: bold;
-    text-align: center;
-    color: whitesmoke;
-    text-shadow: -1px 1px 0 #000,
-        1px 1px 0 #000,
-        1px -1px 0 #000,
-        -1px -1px 0 #000;
+  font-size: calc(30px + (70 - 30) * ((100vw - 320px) / (1200 - 320)));
+  font-weight: bold;
+  text-align: center;
+  color: whitesmoke;
+  text-shadow:
+    -1px 1px 0 #000,
+    1px 1px 0 #000,
+    1px -1px 0 #000,
+    -1px -1px 0 #000;
+}
+
+.auth-box {
+  max-width: 420px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+}
+.auth-box img {
+  max-width: 130px;
+}
+.auth-box form {
+  display: grid;
+  gap: 1rem;
+  text-align: left;
+}
+.auth-box label {
+  display: grid;
+  gap: 0.35rem;
+}
+.auth-box input,
+.auth-box button {
+  padding: 0.6rem;
+  font: inherit;
+}
+.error {
+  color: #a00;
+}
+.overlay {
+  min-height: 100%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.35);
+}
+.secret-message,
+.secret-link {
+  color: white;
+  font-size: 1.2rem;
 }

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <main class="auth-box">
+      <h1>Log in</h1>
+      <form action="/login" method="post">
+        <label>Username<input name="username" required /></label
+        ><label
+          >Password<input name="password" type="password" required /></label
+        ><button>Log in</button>
+      </form>
+      <p><a href="/auth/google">Continue with Google</a></p>
+      <p>Need an account? <a href="/register">Register</a></p>
+    </main>
+  </body>
+</html>
