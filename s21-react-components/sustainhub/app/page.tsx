@@ -1,45 +1,13 @@
-"use client";
-import Image from "next/image";
-import Link from "next/link";
-import { SAMPLE_INITIATIVES } from "./initiatives";
+'use client';
+import Sample from "../components/Sample";
 
-export default function Home() {
-  const [initiatives, setInitiatives] = useState(SAMPLE_INITIATIVES);
+const Home = () => {
+
   return (
-    <main>
-      <h1>Climate Action Initiatives</h1>
-
-      <div>
-        {initiatives.map((item) => {
-          return (
-            <article key={item.id}>
-              <Link href={"/initiatives/" + item.id}>
-                <h2>{item.title}</h2>
-                <p>{item.votes} votes</p>
-              </Link>
-
-              <button onClick={() => handleVote(item.id)}>
-                Vote
-              </button>
-            </article>
-          );
-        })}
-      </div>
-    </main>
+    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+      <Sample />
+    </div>
   );
-}
+};
 
-  function handleVote(id: string) {
-    const updatedInitiatives = initiatives.map((item) => {
-      if (item.id === id) {
-        return {
-          ...item,
-          votes: item.votes + 1,
-        };
-      }
-
-      return item;
-    });
-
-    setInitiatives(updatedInitiatives);
-  }
+export default Home;

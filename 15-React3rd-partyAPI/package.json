@@ -1,0 +1,22 @@
+{
+  "name": "15-react-api",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "node server.js",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "bootstrap": "latest",
+    "cors": "latest",
+    "express": "latest",
+    "mongoose": "latest",
+    "react": "latest",
+    "react-bootstrap": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest"
+  },
+  "devDependencies": {}
+}
